@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AGAA Softball · Volunteer Sign-Up</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="icon" href="assets/agaa-logo.png">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#schedule">
+        <img class="logo" src="assets/agaa-logo.png" alt="AGAA Softball logo">
+        <span class="org"><b>AGAA Softball</b><span>Volunteer Sign-Up</span></span>
+      </a>
+      <nav class="main" id="nav">
+        <a href="#schedule" data-r="schedule">Schedule &amp; Sign-Up</a>
+        <a href="#guides" data-r="guides">What's Involved</a>
+        <a href="#mine" data-r="mine">My Sign-Ups</a>
+        <a href="#admin" data-r="admin">Board Admin</a>
+      </nav>
+    </div>
+    <div class="stripe"></div>
+  </header>
+
+  <div class="demobar">
+    <div class="demobar-inner">
+      <b>DEMO MODE</b>
+      <span>Sample data only. Pretend today is
+        <input type="datetime-local" id="demoNow"> so you can see closed past games.</span>
+      <span class="spacer"></span>
+      <button class="linkbtn" id="resetDemo">Reset demo data</button>
+    </div>
+  </div>
+
+  <main id="app"></main>
+  <footer>AGAA Softball · Volunteer tracking only — no payments or personal info beyond name &amp; email are collected.</footer>
+  <div id="modal-root"></div>
+  <script src="app.js?v=5"></script>
+</body>
+</html>
